@@ -17,7 +17,7 @@
     <a class="brand" href="#home" aria-label="Accueil"><span class="brand-mark">LO</span><span>Lhoussaine OUSTANI<span class="accent">.</span></span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
     <nav id="mainNav" aria-label="Navigation principale">
-      <a href="#about">Profil</a><a href="#expertise">Expertise</a><a href="#experience">Parcours</a><a href="#work">Démos</a><a href="#education">Formation</a>
+      <a href="#about">Profil</a><a href="#expertise">Expertise</a><a href="#ai-qa">IA & QA</a><a href="#experience">Parcours</a><a href="#work">Démos</a><a href="#education">Formation</a>
       <a class="nav-contact" href="#contact">Me contacter <span>↗</span></a>
     </nav>
   </header>
@@ -81,8 +81,43 @@
       <p class="disclaimer">Les technologies présentées correspondent aux compétences mentionnées dans mon parcours. Le niveau et la fréquence de pratique varient selon les contextes projet.</p>
     </section>
 
+    <section class="section-wrap section-block" id="ai-qa">
+      <div class="section-heading reveal">
+        <span class="section-index">03 — IA & QA</span>
+        <h2>L’intelligence artificielle<br><span class="muted-title">au service de la qualité logicielle.</span></h2>
+        <p class="section-subtitle">J’utilise GitHub Copilot et Claude comme assistants dans mes activités QA, de la préparation des tests à l’analyse des résultats.</p>
+      </div>
+      <div class="ai-tools reveal" aria-label="Outils d'intelligence artificielle utilisés">
+        <span class="ai-tool"><b>✳</b> GitHub Copilot</span>
+        <span class="ai-tool"><b>✧</b> Claude</span>
+      </div>
+      <div class="ai-grid">
+        <article class="ai-card reveal">
+          <div class="ai-card-top"><span class="ai-icon">✦</span><span class="ai-card-number">01 / TEST DESIGN</span></div>
+          <h3>Génération de cas à partir des User Stories</h3>
+          <p>Mettre en place un agent IA pour générer des cas d’utilisation à partir des User Stories (US), en s’appuyant sur les exigences et les règles métier.</p>
+        </article>
+        <article class="ai-card reveal">
+          <div class="ai-card-top"><span class="ai-icon">⌕</span><span class="ai-card-number">02 / LOCATORS</span></div>
+          <h3>Identification des sélecteurs Web & Mobile</h3>
+          <p>Identifier rapidement les sélecteurs pertinents dans le code applicatif pour fiabiliser les interactions automatisées.</p>
+        </article>
+        <article class="ai-card reveal">
+          <div class="ai-card-top"><span class="ai-icon">⌘</span><span class="ai-card-number">03 / FRAMEWORK</span></div>
+          <h3>Structuration du socle d’automatisation</h3>
+          <p>Préparer une base propre de Page Objects et de step definitions pour organiser et maintenir les scénarios automatisés.</p>
+        </article>
+        <article class="ai-card reveal">
+          <div class="ai-card-top"><span class="ai-icon">⌁</span><span class="ai-card-number">04 / DEBUGGING</span></div>
+          <h3>Analyse des traces et tests instables</h3>
+          <p>Lire les logs et les traces d’exécution, isoler les causes possibles d’un test instable et accélérer l’analyse des échecs.</p>
+        </article>
+      </div>
+      <p class="ai-disclaimer reveal">L’IA intervient comme un assistant : les propositions générées sont relues, ajustées et validées avant leur intégration dans les activités de test.</p>
+    </section>
+
     <section class="section-wrap section-block" id="experience">
-      <div class="section-heading reveal"><span class="section-index">03 — PARCOURS</span><h2>Des expériences concrètes,<br><span class="muted-title">des contextes exigeants.</span></h2></div>
+      <div class="section-heading reveal"><span class="section-index">04 — PARCOURS</span><h2>Des expériences concrètes,<br><span class="muted-title">des contextes exigeants.</span></h2></div>
       <div class="experience-layout">
         <div class="experience-intro reveal"><span class="mini-kicker">EXPÉRIENCE PROFESSIONNELLE</span><p>Du test backend à la qualification fonctionnelle, avec une attention constante portée à la collaboration et à la fiabilité des livraisons.</p><a class="text-link" href="https://www.linkedin.com/in/lhoussaine-oustani-767baa151/" target="_blank" rel="noreferrer">Parcours LinkedIn <span>↗</span></a></div>
         <div class="timeline">
@@ -96,7 +131,7 @@
     </section>
 
     <section class="section-wrap section-block" id="work">
-      <div class="section-heading reveal"><span class="section-index">04 — LABORATOIRE QA</span><h2>La pratique avant<br><span class="muted-title">les grandes promesses.</span></h2><p class="section-subtitle">Quelques démonstrations personnelles envisagées pour rendre mes méthodes de test visibles et vérifiables.</p></div>
+      <div class="section-heading reveal"><span class="section-index">05 — LABORATOIRE QA</span><h2>La pratique avant<br><span class="muted-title">les grandes promesses.</span></h2><p class="section-subtitle">Quelques démonstrations personnelles envisagées pour rendre mes méthodes de test visibles et vérifiables.</p></div>
       <div class="work-grid">
         <article class="work-card reveal"><div class="work-visual api-visual"><span class="visual-chip">REST API</span><div class="api-lines"><i></i><i></i><i></i><i></i></div><b>200 <small>OK</small></b></div><div class="work-body"><div class="work-meta"><span>01 / API TESTING</span><span class="status">À CONSTRUIRE</span></div><h3>Validation d’API REST</h3><p>Scénarios nominaux et négatifs, statuts HTTP, validation JSON et règles métier avec Postman.</p><div class="work-stack">POSTMAN · HTTP · JSON</div></div></article>
         <article class="work-card reveal"><div class="work-visual auto-visual"><span class="visual-chip">AUTOMATION</span><div class="browser-mock"><div class="browser-head">● ● ●</div><div class="browser-content"><i></i><i></i><b>✓</b></div></div></div><div class="work-body"><div class="work-meta"><span>02 / TEST AUTOMATION</span><span class="status">À CONSTRUIRE</span></div><h3>Framework Selenium / Python</h3><p>Exemple de structure Page Object Model, attentes explicites, assertions et rapport d’exécution.</p><div class="work-stack">SELENIUM · PYTHON · POM</div></div></article>
@@ -106,7 +141,7 @@
     </section>
 
     <section class="section-wrap section-block" id="education">
-      <div class="section-heading reveal"><span class="section-index">05 — FORMATION</span><h2>Un socle académique,<br><span class="muted-title">des certifications métier.</span></h2></div>
+      <div class="section-heading reveal"><span class="section-index">06 — FORMATION</span><h2>Un socle académique,<br><span class="muted-title">des certifications métier.</span></h2></div>
       <div class="education-grid">
         <article class="education-card main-education reveal"><span class="education-type">DIPLÔME</span><div class="education-symbol">M2</div><h3>Master 2 MIAGE</h3><p>Université d’Orléans</p><span class="education-year">FORMATION UNIVERSITAIRE</span></article>
         <article class="education-card reveal"><span class="education-type">CERTIFICATION</span><div class="cert-seal">✓</div><h3>ISTQB Foundation</h3><p>GASQ.org · 2024</p></article>
@@ -117,7 +152,7 @@
     </section>
 
     <section class="section-wrap contact-section" id="contact">
-      <div class="contact-panel reveal"><div class="contact-orb"></div><span class="section-index">06 — CONTACT</span><h2>Et si on parlait<br><span class="gradient-text">qualité logicielle ?</span></h2><p>Vous recherchez un profil QA fonctionnel, technique ou orienté automatisation ? Je serais ravi d’échanger sur vos enjeux et vos projets.</p><div class="hero-actions"><a class="button button-primary" href="https://www.linkedin.com/in/lhoussaine-oustani-767baa151/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a class="button button-quiet" href="https://github.com/LO1992" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a class="button button-quiet" href="mailto:lhoussaine.oustani@gmail.com?subject=Prise%20de%20contact%20%E2%80%94%20Portfolio%20QA">M’envoyer un e-mail <span>↗</span></a></div><a class="email-placeholder email-link" href="mailto:lhoussaine.oustani@gmail.com">lhoussaine.oustani@gmail.com</a></div>
+      <div class="contact-panel reveal"><div class="contact-orb"></div><span class="section-index">07 — CONTACT</span><h2>Et si on parlait<br><span class="gradient-text">qualité logicielle ?</span></h2><p>Vous recherchez un profil QA fonctionnel, technique ou orienté automatisation ? Je serais ravi d’échanger sur vos enjeux et vos projets.</p><div class="hero-actions"><a class="button button-primary" href="https://www.linkedin.com/in/lhoussaine-oustani-767baa151/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a class="button button-quiet" href="https://github.com/LO1992" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a class="button button-quiet" href="mailto:lhoussaine.oustani@gmail.com?subject=Prise%20de%20contact%20%E2%80%94%20Portfolio%20QA">M’envoyer un e-mail <span>↗</span></a></div><a class="email-placeholder email-link" href="mailto:lhoussaine.oustani@gmail.com">lhoussaine.oustani@gmail.com</a></div>
     </section>
   </main>
   <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">LO</span><span>Lhoussaine OUSTANI<span class="accent">.</span></span></a><span>© <span id="year"></span> Lhoussaine Oustani · Portfolio QA</span><a href="#home">Retour en haut ↑</a></footer>

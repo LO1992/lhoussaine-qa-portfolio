@@ -158,3 +158,27 @@ nav .nav-contact{border-color:#2563eb;color:#1d4ed8;background:#eff6ff}
   .contact-panel{background:linear-gradient(145deg,#edf5ff,#fff)}
   .footer .brand{color:#203b5a}
 }
+
+
+/* AI & QA section */
+.ai-tools{display:flex;flex-wrap:wrap;gap:10px;margin:-20px 0 25px}
+.ai-tool{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid #cbdcf0;border-radius:999px;background:#fff;color:#25496f;font-size:12px;font-weight:700;box-shadow:0 4px 14px rgba(37,70,109,.04)}
+.ai-tool b{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#edf4ff;color:#2563eb;font-size:14px}
+.ai-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.ai-card{padding:25px 24px;background:#fff;border:1px solid #dce6f1;border-radius:11px;box-shadow:0 7px 24px rgba(37,70,109,.045);transition:transform .25s,border-color .25s,box-shadow .25s}
+.ai-card:hover{transform:translateY(-4px);border-color:#9bbce7;box-shadow:0 12px 28px rgba(37,99,235,.08)}
+.ai-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}
+.ai-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:#edf4ff;color:#2563eb;font-size:19px}
+.ai-card-number{font:10px var(--mono);letter-spacing:1px;color:#52749d}
+.ai-card h3{margin:0 0 9px;color:#203b5a;font-size:17px;line-height:1.45}
+.ai-card p{margin:0;color:#5d7189;font-size:13px;line-height:1.85}
+.ai-disclaimer{margin:19px 0 0;padding:14px 16px;border-left:3px solid #2563eb;background:#f0f6ff;color:#536d89;font-size:12px;line-height:1.8}
+@media(min-width:901px){
+  .ai-card{min-height:205px}
+}
+@media(max-width:640px){
+  .ai-tools{margin:-10px 0 22px}
+  .ai-grid{grid-template-columns:1fr}
+  .ai-card{padding:21px 19px}
+  .ai-card h3{font-size:16px}
+}
